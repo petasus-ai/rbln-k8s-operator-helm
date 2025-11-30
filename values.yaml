@@ -11,7 +11,7 @@ workloadType: "vm-passthrough"
 operator:
   image:
     repository: quay.io/edgestack/rbln-npu-operator
-    tag: latest
+    tag: stable-3.4
     pullPolicy: IfNotPresent
   replicas: 1
   resources:
