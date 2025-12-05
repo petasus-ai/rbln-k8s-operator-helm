@@ -2,8 +2,8 @@ apiVersion: v2
 name: rbln-npu-operator
 description: A Helm chart for Rebellions K8S Operator
 type: application
-version: 3.4.0
-appVersion: "3.4.0"
+version: 3.5.0
+appVersion: "3.5.0"
 sources:
   - https://github.com/rebellions-sw/rbln-npu-operator
 
